@@ -1,0 +1,177 @@
+/* animations */
+
+/* nav fade in from top */
+.nav-logo, .nav-signup, .nav-login {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeDown 0.5s ease forwards;
+}
+
+.nav-logo { animation-delay: 0.1s; }
+.nav-signup { animation-delay: 0.25s; }
+.nav-login { animation-delay: 0.35s; }
+
+@keyframes fadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* hero word slide up */
+.hero-title .word {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.5s ease forwards;
+}
+
+.hero-title .word:nth-child(1) { animation-delay: 0.3s; }
+.hero-title .word:nth-child(2) { animation-delay: 0.45s; }
+.hero-title .word:nth-child(3) { animation-delay: 0.6s; }
+.hero-title .word:nth-child(4) { animation-delay: 0.75s; }
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* hero subtext */
+.hero-sub {
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+  animation-delay: 1s;
+}
+
+/* hero button */
+.hero-btn {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: scaleIn 0.4s ease forwards;
+  animation-delay: 1.2s;
+}
+
+@keyframes scaleIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* hero cards slide in — override floating-card */
+.hero-cards .dash-card {
+  opacity: 0;
+  transform: translateX(60px);
+  animation: slideInRight 0.6s ease forwards !important;
+}
+
+.hero-cards .dash-card-top {
+  animation-delay: 1.0s !important;
+}
+
+.hero-cards .dash-card-bottom {
+  animation-delay: 1.3s !important;
+}
+
+@keyframes slideInRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* after slide-in done, JS adds .animated -> float */
+.hero-cards .dash-card.animated {
+  opacity: 1;
+  transform: translateX(0);
+  animation: float 4s ease-in-out infinite !important;
+  animation-delay: 0s !important;
+}
+
+.hero-cards .dash-card.animated.floating-card-delay {
+  animation-delay: 2s !important;
+}
+
+/* floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* feature cards reveal */
+.feat-card[data-reveal] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.feat-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* feature icon bounce */
+.feat-card:hover .feat-icon {
+  animation: iconBounce 0.4s ease;
+}
+
+@keyframes iconBounce {
+  0%, 100% { transform: scale(1.15); }
+  50% { transform: scale(1.3) translateY(-4px); }
+}
+
+/* testimonial reveal */
+[data-reveal-up] {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+[data-reveal-up].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* shimmer on yellow buttons */
+.btn-yellow::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transition: none;
+  pointer-events: none;
+}
+
+.btn-yellow:hover::after {
+  animation: shimmer 0.6s ease forwards;
+}
+
+@keyframes shimmer {
+  to { left: 120%; }
+}
+
+/* ripple on send btn */
+@keyframes rippleAnim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* cta card float */
+.cta-card-wrap {
+  animation: float 5s ease-in-out infinite;
+}

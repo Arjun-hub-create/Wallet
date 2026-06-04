@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wallet — the all-in-one SaaS wallet for managing your finances, cards, and transactions in one place.">
+  <title>Wallet — SaaS Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- nav -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Wallet</a>
+      <div class="nav-links">
+        <a href="#" class="nav-signup">Sign up</a>
+        <a href="#" class="nav-login">Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-txt">
+          <h1 class="hero-title">
+            <span class="word">SaaS</span>
+            <span class="word">Landing</span>
+            <span class="word">Page</span>
+            <span class="word">Template</span>
+          </h1>
+          <p class="hero-sub">This is a template Figma file, turned into code using Anima. Learn more at AnimaApp.com</p>
+          <a href="#" class="btn-yellow hero-btn">Get started</a>
+        </div>
+        <div class="hero-cards">
+          <!-- card 1: monthly plan + spending freq -->
+          <div class="dash-card dash-card-top floating-card">
+            <div class="mini-card mini-donut-card">
+              <span class="mini-label">Monthly plan</span>
+              <div class="donut-wrap-mini">
+                <div class="donut-mini"></div>
+                <span class="donut-val donut-val-top">100</span>
+                <span class="donut-val donut-val-right">300</span>
+                <span class="donut-val donut-val-bottom">200</span>
+                <span class="donut-val donut-val-left">300</span>
+              </div>
+            </div>
+            <div class="mini-card mini-freq-card">
+              <span class="mini-label">Spending frequency</span>
+              <div class="freq-chart-mini">
+                <svg viewBox="0 0 200 60" class="freq-svg">
+                  <path d="M0,40 C20,10 40,50 60,25 C80,0 100,45 120,20 C140,5 160,50 180,30 C190,20 200,35 200,35" fill="none" stroke="#f5c518" stroke-width="2"/>
+                </svg>
+                <div class="freq-days">
+                  <span>MON</span><span>TUE</span><span>WED</span><span class="active">THU</span><span>FRI</span><span>SAT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- card 2: weekly plan area chart -->
+          <div class="dash-card dash-card-bottom floating-card floating-card-delay">
+            <div class="mini-card mini-weekly-card">
+              <span class="mini-label">Weekly plan</span>
+              <div class="weekly-chart">
+                <svg viewBox="0 0 260 100" class="weekly-svg">
+                  <defs>
+                    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.5"/>
+                      <stop offset="100%" stop-color="#f5c518" stop-opacity="0.05"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,80 C30,60 50,40 80,50 C110,60 130,20 160,30 C190,40 220,25 260,35 L260,100 L0,100Z" fill="url(#areaGrad)"/>
+                  <path d="M0,80 C30,60 50,40 80,50 C110,60 130,20 160,30 C190,40 220,25 260,35" fill="none" stroke="#f5c518" stroke-width="2"/>
+                </svg>
+                <div class="weekly-dates">
+                  <span>AUG 20</span><span>AUG 22</span><span class="active">AUG 24</span><span>AUG 25</span><span>AUG 26</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- logos -->
+    <section class="logos-section">
+      <div class="logos-track" id="logosTrack">
+        <div class="logo-item">
+          <span class="logo-text logo-accenture">accenture</span>
+        </div>
+        <div class="logo-item">
+          <span class="logo-text logo-apple">&#63743;</span>
+        </div>
+        <div class="logo-item">
+          <span class="logo-text logo-microsoft"><span class="ms-icon">&#9638;&#9638;<br>&#9638;&#9638;</span> Microsoft</span>
+        </div>
+        <div class="logo-item">
+          <span class="logo-text logo-google">Google</span>
+        </div>
+        <div class="logo-item">
+          <span class="logo-text logo-bearing">BearingPoint<span class="bp-dot">.</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- product showcase -->
+    <section class="product-section">
+      <div class="product-inner">
+        <div class="dashboard" id="dashboard">
+          <!-- sidebar -->
+          <div class="dash-sidebar">
+            <div class="dash-logo">
+              <span class="dash-logo-icon"></span>
+              Wallet
+            </div>
+            <nav class="dash-nav">
+              <a href="#" class="dash-nav-item active">
+                <span class="dash-icon dash-icon-grid"></span>
+                Dashboard
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dash-icon dash-icon-goal"></span>
+                My goals
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dash-icon dash-icon-trans"></span>
+                Transactions
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dash-icon dash-icon-budget"></span>
+                Budget
+              </a>
+            </nav>
+          </div>
+          <!-- main area -->
+          <div class="dash-main">
+            <div class="dash-topbar">
+              <div class="dash-search">
+                <span class="search-icon">&#128269;</span>
+                <span class="search-placeholder">Search activity</span>
+              </div>
+              <div class="dash-avatars">
+                <span class="dash-av av-1"></span>
+                <span class="dash-av av-2"></span>
+                <span class="dash-av av-3"></span>
+                <span class="dash-av av-main"></span>
+              </div>
+            </div>
+            <div class="dash-greeting">
+              <h2>Hello Arjun &#9996;</h2>
+              <p>Here is your report overview</p>
+            </div>
+            <div class="dash-stats">
+              <div class="stat-card stat-balance">
+                <span class="stat-label">My balance</span>
+                <span class="stat-value stat-big">121,00€</span>
+              </div>
+              <div class="stat-card stat-income">
+                <span class="stat-label">Income</span>
+                <span class="stat-value"><span class="dot dot-green"></span> 64,00€</span>
+              </div>
+              <div class="stat-card stat-expense">
+                <span class="stat-label">Expenses</span>
+                <span class="stat-value"><span class="dot dot-red"></span> -33,00€</span>
+              </div>
+            </div>
+            <div class="dash-charts">
+              <div class="chart-card chart-monthly">
+                <span class="chart-title">Monthly plan</span>
+                <div class="donut-container">
+                  <div class="donut-chart"></div>
+                  <span class="donut-label donut-l-top">100</span>
+                  <span class="donut-label donut-l-right">300</span>
+                  <span class="donut-label donut-l-bottom">200</span>
+                  <span class="donut-label donut-l-left">300</span>
+                </div>
+              </div>
+              <div class="chart-card chart-freq">
+                <span class="chart-title">Spending frequency</span>
+                <div class="freq-container">
+                  <svg viewBox="0 0 280 80" class="freq-main-svg">
+                    <path d="M0,55 C15,35 30,60 50,40 C70,20 85,55 105,35 C125,15 140,50 160,30 C180,15 200,55 220,40 C240,25 260,45 280,50" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+                    <path d="M0,50 C20,15 40,55 65,30 C90,5 110,50 135,25 C155,5 175,45 200,35 C220,20 250,50 280,40" fill="none" stroke="#f5c518" stroke-width="2.5"/>
+                  </svg>
+                  <div class="freq-labels">
+                    <span>MON</span><span>TUE</span><span>WED</span><span class="active">THU</span><span>FRI</span><span>SAT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- features -->
+    <section class="features-section">
+      <div class="feat-cards">
+        <div class="feat-card" data-reveal>
+          <div class="feat-icon feat-icon-blue">
+            <span>&#128179;</span>
+          </div>
+          <h3 class="feat-title">Customizable card</h3>
+          <p class="feat-desc">Custom your own card for your exact incomes and expenses needs.</p>
+        </div>
+        <div class="feat-card" data-reveal>
+          <div class="feat-icon feat-icon-purple">
+            <span>&#36;</span>
+          </div>
+          <h3 class="feat-title">No payment fee</h3>
+          <p class="feat-desc">Transfer your payment all over the world with no payment fee.</p>
+        </div>
+        <div class="feat-card" data-reveal>
+          <div class="feat-icon feat-icon-yellow">
+            <span>&#128188;</span>
+          </div>
+          <h3 class="feat-title">All in one place</h3>
+          <p class="feat-desc">The right place to keep your credit and debit cards, boarding passes & more.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonial -->
+    <section class="testimonial-section">
+      <div class="testimonial-card" data-reveal-up>
+        <blockquote class="testimonial-quote">
+          &#8220;Wallet is a great product! All of my most important information is there - credit cards, transit cards, boarding passes, tickets, and more. And I don&#8217;t need to worry because it&#8217;s all in one place! thanks!&#8221;
+        </blockquote>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar"></div>
+          <div class="testimonial-info">
+            <span class="testimonial-name">Arjun M</span>
+            <div class="testimonial-stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- cta -->
+    <section class="cta-section">
+      <div class="cta-inner">
+        <div class="cta-txt">
+          <h2 class="cta-title">Questions?<br>Let's talk</h2>
+          <p class="cta-sub">Contact us through our 24/7 live chat.<br>We're always happy to help!</p>
+          <a href="#" class="btn-yellow cta-btn">Get started</a>
+        </div>
+        <div class="cta-illustration">
+          <div class="cta-card-wrap floating-card">
+            <div class="wallet-cards">
+              <div class="w-card w-card-1">
+                <span class="w-label">W.</span>
+                <div class="w-shape w-shape-flag"></div>
+              </div>
+              <div class="w-card w-card-2">
+                <span class="w-label">W.</span>
+                <div class="w-shape w-shape-circle"></div>
+              </div>
+              <div class="w-card w-card-3">
+                <span class="w-card-title">Primary Card</span>
+                <div class="w-shape w-shape-star"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">Wallet</span>
+        <div class="footer-links">
+          <span>&copy; Wallet 2022</span>
+          <a href="#">Privacy policy</a>
+          <a href="#">Cookies policy</a>
+          <a href="#">Terms of use</a>
+        </div>
+      </div>
+      <div class="footer-right">
+        <span class="footer-cta-text">Updates right to your Inbox</span>
+        <div class="footer-form">
+          <input type="email" placeholder="Email Address" class="footer-input" id="footerEmail">
+          <button class="footer-send" id="sendBtn">Send</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
